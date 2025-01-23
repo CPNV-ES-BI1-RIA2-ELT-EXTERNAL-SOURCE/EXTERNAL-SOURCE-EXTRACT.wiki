@@ -1,3 +1,4 @@
+```yaml
 openapi: 3.0.3
 info:
   title: Extract API Service
@@ -54,3 +55,4 @@ paths:
                   details:
                     type: string
                     example: Extraction process stopped after 3 retries
+```

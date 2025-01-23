@@ -1,0 +1,1 @@
+![Class Diagram](https://github.com/CPNV-ES-BI1-RIA2-ELT-EXTERNAL-SOURCE/EXTERNAL-SOURCE-EXTRACT/blob/develop/docs/class_diagram.png?raw=true)

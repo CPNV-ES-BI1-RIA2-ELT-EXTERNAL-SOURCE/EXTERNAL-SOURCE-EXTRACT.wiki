@@ -25,13 +25,7 @@ The `JobRoutes` module defines an API endpoint, `/api/v1/data/extract`, for mana
      "error": "Missing endpoint parameter"
    }
    ```
-3. **Internal Server Error (500)**:
-   ```json
-   {
-     "error": "Max retries reached while trying to extract data",
-     "details": "Extraction process stopped after 3 retries"
-   }
-   ```
+
 
 #### **Module Features**
 1. **Cache Management**:

@@ -32,4 +32,4 @@ The project includes several key attributes that reflect critical components and
 
 ## **Conclusion**
 
-These technology choices and conventions aim to create a robust, maintainable, and scalable application. The combination of Ruby, Minitest, and effective attribute naming ensures a clean codebase, while decisions around timestamps and record definitions facilitate efficient data management.
+These technology choices and conventions aim to create a robust, maintainable, and scalable application. The combination of Ruby, Minitest, and effective attribute naming ensures a clean codebase.

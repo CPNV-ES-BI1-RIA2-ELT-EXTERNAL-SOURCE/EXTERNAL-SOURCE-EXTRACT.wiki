@@ -13,10 +13,6 @@ We chose Ruby because it meets the following requirements:
 - Language must be compatible with HTTP and JSON
 - Can be dockerized
 
-Here’s a more concise version of the Sinatra section:
-
----
-
 ### **Sinatra Framework**
 We chose **Sinatra** for its simplicity, flexibility, and suitability for lightweight API. 
 
